@@ -7,9 +7,9 @@ export default function Index() {
       <div
        className="absolute text-[120px] md:text-[200px] font-medium font-rubik text-[#111019] pointer-events-none z-[1] opacity-50 md:opacity-100"
   style={{
-    top: "1620px", // bisa diubah sesuai kebutuhan
-    left: "70%", // biar selalu di tengah horizontal
-    transform: "translateX(-50%)", // koreksi agar benar-benar center
+    top: "1620px", 
+    left: "70%",
+    transform: "translateX(-50%)", 
     WebkitTextStroke: "1px #35324d",
     
   }}
