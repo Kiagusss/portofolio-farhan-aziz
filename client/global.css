@@ -1,0 +1,102 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=Rubik:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 246 242 248;
+    --foreground: 0 0% 100%;
+
+    --card: 246 242 248;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 246 242 248;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 218 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 16%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 16%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 0 0% 16%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 238 234 252;
+    --input: 238 234 252;
+    --ring: 218 100% 50%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 246 242 248;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 218 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 16%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 238 234 252;
+    --sidebar-ring: 218 100% 50%;
+  }
+
+  .dark {
+    --background: 246 242 248;
+    --foreground: 0 0% 100%;
+
+    --card: 246 242 248;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 246 242 248;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 218 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 16%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 16%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 0 0% 16%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 238 234 252;
+    --input: 238 234 252;
+    --ring: 218 100% 50%;
+    --sidebar-background: 246 242 248;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 218 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 16%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 238 234 252;
+    --sidebar-ring: 218 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
